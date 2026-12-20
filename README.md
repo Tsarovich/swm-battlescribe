@@ -10,7 +10,10 @@ Unit data for Wizards of the Coast's **Star Wars Miniatures** game (2004–2010)
 
    `https://github.com/Tsarovich/swm-battlescribe`
 
-4. Wait for it to download, then create a new list and pick **Star Wars Miniatures**.
+4. Under **Version**, choose **Latest changes** (not "Latest release"), then tap **Add game**.
+5. Open the game, tap **New list**, name it and pick your faction.
+
+Tip: in the unit list, tap the sort icon next to the search box and pick **Costs – Ascending** to list units from cheapest to most expensive.
 
 Updates published here are picked up by New Recruit automatically.
 
